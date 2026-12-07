@@ -29,3 +29,11 @@ certs/*
 # Academic report
 Report*.pdf
 Report*.docx
+/bin/
+
+# Eclipse
+.project
+.classpath
+.settings/
+.metadata/
+bin/
