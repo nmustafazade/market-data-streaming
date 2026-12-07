@@ -1,0 +1,3 @@
+Protocol,AverageFirstMessageMs,AverageIntervalMs
+TCP,5.531242,20.003833
+SSL,43.968300,20.003939

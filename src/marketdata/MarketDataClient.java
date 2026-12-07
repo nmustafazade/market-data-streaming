@@ -28,9 +28,18 @@ public class MarketDataClient {
 
         System.out.println("1. TCP");
         System.out.println("2. SSL/TLS");
+        System.out.println("3. Benchmark");
 
         System.out.print("Select protocol: ");
         String choice = scanner.nextLine().trim();
+        
+        if (choice.equals("3")) {
+
+            Benchmark.runBenchmark();
+
+            scanner.close();
+            return;
+        }
 
         if (!choice.equals("1") && !choice.equals("2")) {
 
