@@ -18,6 +18,7 @@ certs/*
 *.p12
 *.jks
 *.key
+*.crt
 
 # Wireshark captures
 *.pcap
