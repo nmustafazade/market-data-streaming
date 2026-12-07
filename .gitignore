@@ -1,0 +1,31 @@
+# Java
+*.class
+out/
+build/
+target/
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+
+# macOS
+.DS_Store
+
+# Certificates and private keys
+certs/*
+!certs/.gitkeep
+*.p12
+*.jks
+*.key
+
+# Wireshark captures
+*.pcap
+*.pcapng
+
+# Passwords
+.env
+
+# Academic report
+Report*.pdf
+Report*.docx
